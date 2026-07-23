@@ -1,0 +1,8 @@
+openpyxl
+pandas
+sentence-transformers
+chromadb
+fastapi
+uvicorn[standard]
+anthropic
+python-dotenv
